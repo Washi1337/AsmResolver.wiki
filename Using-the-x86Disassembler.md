@@ -56,7 +56,7 @@ The Operand class is a representation of an operand value of an assembly instruc
 
 * **Value**  
 Gets the value of the operand.
-* **OperandType**
+* **OperandType**  
 Gets the notation of the operand.
-* **Addition**
+* **Addition**  
 Gets an integer value that contains a memory addition of the operand (if present).

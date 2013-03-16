@@ -15,4 +15,4 @@ The library consists of the following namespaces:
 
 ### Tutorials
 
-[Reading and Writing Assemblies](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/Reading-and-Writing-Assemblies)
+* [Reading and Writing Assemblies](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/Reading-and-Writing-Assemblies)

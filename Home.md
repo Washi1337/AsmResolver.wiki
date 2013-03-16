@@ -7,3 +7,4 @@ AsmResolver is a library that allows you to read and edit any kind of PE file, i
 * [Reading and Writing Assemblies](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/Reading-and-Writing-Assemblies)
 * [.NET Streams and Tables](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/.NET-Streams-and-Tables)
 * [MetaData Members](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/MetaData-Members)
+* [Using the x86Disasembler](https://github.com/TheUnknownProgrammer/AsmResolver/wiki/Using-the-x86Disassembler)

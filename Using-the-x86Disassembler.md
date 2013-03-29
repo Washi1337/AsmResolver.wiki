@@ -9,6 +9,9 @@ Disassembles the instruction at the current offset and advances the current offs
 
 These two functions will return an instance of the **InstructionCollection** class, which holds the disassembled instructions. 
 
+Example  
+`InstructionCollection instructions = assembly.Disassembler.Disassemble(startOffset, length);`
+
 ## The x86Instruction class
 
 The **x86Disassembler** translates the bytes into x86Instruction instances. The x86Instruction has got the following properties:

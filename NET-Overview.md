@@ -9,7 +9,7 @@ Low level (unlocked) vs High level (locked) mode
 
 In order to fully facilitate support for the .NET file format support, AsmResolver introduces two modes in which a programmer can operate in:
 
--   **Low level (unlocked) mode:** By default, AsmResolver opens assemblies in this mode. Key features include:
+-   [**Low level (unlocked) mode:**](https://github.com/Washi1337/AsmResolver/wiki/NET-Low-Level) By default, AsmResolver opens assemblies in this mode. Key features include:
     - Full access (read and write) to all raw metadata structures. These include:
         - Raw metadata streams
         - Raw metadata tables, rows and columns
@@ -17,7 +17,7 @@ In order to fully facilitate support for the .NET file format support, AsmResolv
     - No verification on any of the put in values.
     - Streams are serialized "as-is" upon saving.
 
--   **High level (locked) mode:** This mode is probably the most commonly used mode for inspecting .NET files and is probably the most easy to use. Key features include:
+-   [**High level (locked) mode:**](https://github.com/Washi1337/AsmResolver/wiki/NET-High-Level) This mode is probably the most commonly used mode for inspecting .NET files and is probably the most easy to use. Key features include:
     - High level representation is exposed to the programmer, with an API similar to other APIs such as `System.Reflection`. 
         - The root is a `MetadataImage` exposing an `AssemblyDefinition`.
         - `AssemblyDefinition`s define `ModuleDefinition`s.
